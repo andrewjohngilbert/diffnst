@@ -1,148 +1,145 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
+
   <meta charset="utf-8">
-  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
-  <!-- Replace the content tag with appropriate information -->
-  <meta name="description" content="Neural Style Transfer (NST) is the field of study applying neural techniques to modify the artistic appearance of a content image to match the style of a reference style image. Traditionally, NST methods have focused on texture-based image edits, affecting mostly low level information and keeping most image structures the same. ">
-  <meta property="og:title" content="Diff-nst: Diffusion interleaving for deformable neural style transfer"/>
-  <meta property="og:description" content="Neural Style Transfer (NST) is the field of study applying neural techniques to modify the artistic appearance of a content image to match the style of a reference style image. Traditionally, NST methods have focused on texture-based image edits, affecting mostly low level information and keeping most image structures the same. "/>
-  <meta property="og:url" content="https://andrewjohngilbert.github.io/diffnst/"/>
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
-  <meta property="og:image" content="assets/diffnst_teaser.jpg" />
-  <meta property="og:image:width" content="1200"/>
-  <meta property="og:image:height" content="630"/>
-
-
-  <meta name="twitter:title" content="Diff-nst: Diffusion interleaving for deformable neural style transfer">
-  <meta name="twitter:description" content="Neural Style Transfer (NST) is the field of study applying neural techniques to modify the artistic appearance of a content image to match the style of a reference style image. Traditionally, NST methods have focused on texture-based image edits, affecting mostly low level information and keeping most image structures the same. ">
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
-  <meta name="twitter:image" content="assets/diffnst_teaser.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <!-- Keywords for your paper to be indexed by-->
-  <meta name="keywords" content="KEYWORDS SHOULD BE PLACED HERE">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-
   <title>Diff-nst: Diffusion interleaving for deformable neural style transfer</title>
-  <link rel="icon" type="image/x-icon" href="static/images/favicon-32x32.png">
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
-  rel="stylesheet">
+  <meta name="description" content="Neural Style Transfer (NST) is the field of study applying neural techniques to modify the artistic appearance of a content image to match the style of a reference style image.">
+  <meta name="author" content="Dan Ruta, Andrew Gilbert, Gemma C Tarrés, Eli Shechtman, Nick Kolkin, John Collomosse">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/diffnst/">
 
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/diffnst/">
+  <meta property="og:title" content="Diff-nst: Diffusion interleaving for deformable neural style transfer">
+  <meta property="og:description" content="Neural Style Transfer (NST) is the field of study applying neural techniques to modify the artistic appearance of a content image to match the style of a reference style image.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/diffnst/assets/diffnst_teaser.jpg">
+  <meta property="og:image:width" content="1999">
+  <meta property="og:image:height" content="487">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Diff-nst: Diffusion interleaving for deformable neural style transfer">
+  <meta name="twitter:description" content="Neural Style Transfer (NST) is the field of study applying neural techniques to modify the artistic appearance of a content image to match the style of a reference style image.">
+  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/diffnst/assets/diffnst_teaser.jpg">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Diff-nst: Diffusion interleaving for deformable neural style transfer">
+  <meta name="citation_author" content="Dan Ruta">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_author" content="Gemma C Tarrés">
+  <meta name="citation_author" content="Eli Shechtman">
+  <meta name="citation_author" content="Nick Kolkin">
+  <meta name="citation_author" content="John Collomosse">
+  <meta name="citation_publication_date" content="2024">
+  <meta name="citation_conference_title" content="European Conference on Computer Vision (ECCV) Workshops">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/diffnst/assets/DIFF-NST_Diffusion_Interleaving_For_deFormable_Paper.pdf">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Diff-nst: Diffusion interleaving for deformable neural style transfer",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Dan Ruta"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      },
+      {
+        "@type": "Person",
+        "name": "Gemma C Tarrés"
+      },
+      {
+        "@type": "Person",
+        "name": "Eli Shechtman"
+      },
+      {
+        "@type": "Person",
+        "name": "Nick Kolkin"
+      },
+      {
+        "@type": "Person",
+        "name": "John Collomosse"
+      }
+    ],
+    "datePublished": "2024",
+    "url": "https://andrewjohngilbert.github.io/diffnst/",
+    "description": "Neural Style Transfer (NST) is the field of study applying neural techniques to modify the artistic appearance of a content image to match the style of a reference style image.",
+    "image": "https://andrewjohngilbert.github.io/diffnst/assets/diffnst_teaser.jpg",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "European Conference on Computer Vision (ECCV) Workshops"
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="static/images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-  <link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <link rel="stylesheet" href="static/css/project.css">
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script src="static/js/bulma-carousel.min.js"></script>
-  <script src="static/js/bulma-slider.min.js"></script>
-  <script src="static/js/index.js"></script>
+  <script defer src="static/js/project.js"></script>
 </head>
-<body>
+<body class="project-page">
 
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
 
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">Diff-nst: Diffusion interleaving for deformable neural style transfer </h1>
-            <div class="is-size-5 publication-authors">
-              <!-- Paper authors -->
-              <span class="author-block">
-                <a href="https://www.linkedin.com/in/danruta/" target="_blank">Dan Ruta</a><sup>[1]</sup>,</span>
-                <span class="author-block">
-                  <a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a><sup>[1]</sup>,</span>
-                  <span class="author-block">
-                  <a href="https://scholar.google.co.uk/citations?user=Xzt0ib0AAAAJ&hl=en&inst=15262737669262836719&oi=sra" target="_blank">Gemma C Tarrés</a><sup>[1]</sup>,</span>
-                  <span class="author-block">
-                    <a href="https://research.adobe.com/person/eli-shechtman/" target="_blank">Eli Shechtman</a><sup>[2]</sup>,</span>
-                    <span class="author-block">
-                      <a href="https://scholar.google.com/citations?user=MqWYTj0AAAAJ" target="_blank">Nick Kolkin</a><sup>[2]</sup>,</span>
-                  <span class="author-block">
-                    <a href="http://personal.ee.surrey.ac.uk/Personal/J.Collomosse/" target="_blank">John Collomosse</a>[1,2]
-                  </span>
-                  </div>
-
-                  <div class="is-size-5 publication-authors">
-                    <span class="author-block">University of Surrey<sup>[1]</sup>, Adobe Resarch<sup>[2]</sup><br><a href="https://eccv2024.ecva.net/" target="_blank">The European Conference of Computer Vision 2024</a> <a href="https://visarts.eu/index.php" target="_blank">Vision for Art (VISART VII) Workshop</a></span>
-                
-
-                    
-
-
-                  </div>
-
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- Arxiv PDF link -->
-                      <span class="link-block">
-                        <a href="https://andrewjohngilbert.github.io/diffnst/assets/DIFF-NST_Diffusion_Interleaving_For_deFormable_Paper.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
-
-                    <!-- Presentation Slides PDF link -->
-                  <span class="link-block">
-                      <a href="static/pdfs/diffnst_pres.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Slides</span>
-                    </a>
-                  </span>
-  
-                  <!-- Github link -->
-              <!--    <span class="link-block">
-                    <a href="https://github.com/YOUR REPO HERE" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
-              -->
-
-                
-            </div>
-          </div>
-        </div>
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">Diff-nst: Diffusion interleaving for deformable neural style transfer</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://www.linkedin.com/in/danruta/" target="_blank" rel="noopener">Dan Ruta</a><sup>1</sup>,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a><sup>1</sup>,</span>
+        <span class="author-block"><a href="https://www.linkedin.com/in/gemmacanettarres" target="_blank" rel="noopener">Gemma C Tarrés</a><sup>1</sup>,</span>
+        <span class="author-block"><a href="https://research.adobe.com/person/eli-shechtman/" target="_blank" rel="noopener">Eli Shechtman</a><sup>2</sup>,</span>
+        <span class="author-block"><a href="https://scholar.google.com/citations?user=MqWYTj0AAAAJ" target="_blank" rel="noopener">Nick Kolkin</a><sup>2</sup>,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/john-collomosse" target="_blank" rel="noopener">John Collomosse</a><sup>1,2</sup></span>
+      </div>
+      <div class="affiliations">
+        <span><sup>1</sup> University of Surrey</span>
+        <span><sup>2</sup> Adobe Research</span>
+      </div>
+      <p class="venue"><a href="https://eccv2024.ecva.net/" target="_blank" rel="noopener">European Conference on Computer Vision (ECCV) 2024</a>, <a href="https://visarts.eu/index.php" target="_blank" rel="noopener">Vision for Art (VISART VII) Workshop</a></p>
+      <div class="publication-links">
+        <a class="button" href="assets/DIFF-NST_Diffusion_Interleaving_For_deFormable_Paper.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+        <a class="button" href="assets/diffnst_pres.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-desktop" aria-hidden="true"></i></span><span>Slides</span></a>
       </div>
     </div>
-  </div>
-</section>
+  </header>
 
-
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section is-tight">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/diggnst_teaserLarge.png">
-      <h2 class="subtitle has-text-centered">
-        Deformable style transfer using DIFF-NST, compared to baselines: NNST [13], CAST [41], NeAT [25], and PARASOL [31]. Our DIFF-NST method performs style transfer with much stronger style-based form alteration - matching the shapes and structures to those in the style image, not just the colors and textures.
-      </h2>
+      <img src="assets/diggnst_teaserLarge.png" alt="Deformable style transfer using DIFF-NST, compared to baselines: NNST [13], CAST [41], NeAT [25], and PARASOL [31]. Our DIFF-NST method performs style…" width="1999" height="975">
+      <p class="figure-caption is-long">Deformable style transfer using DIFF-NST, compared to baselines: NNST [13], CAST [41], NeAT [25], and PARASOL [31]. Our DIFF-NST method performs style transfer with much stronger style-based form alteration - matching the shapes and structures to those in the style image, not just the colors and textures.</p>
     </div>
   </div>
-</section>
-<!-- End teaser video -->
+  </section>
 
-
-
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
+  <section class="section is-band" id="abstract">
+    <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Abstract</h2>
@@ -154,119 +151,73 @@
       </div>
     </div>
   </div>
-</section>
-<!-- End paper abstract -->
+  </section>
 
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/diffnst_overview.jpg">
-      <h2 class="subtitle has-text-centered">
-        High level visualization of our diffusion-based neural style transfer process. (left) Trainable MLP in the self-attention blocks of the LDM Unet modules. (right) Attention values and ALADIN style codes are extracted from the style image. The content image is re-colored by the style image, after which the LDM extracts content noises from it. These are interleaved into the reverse diffusion process at multiple time steps to generate a stylized version for the loss objective. Green modules are trainable, and blue modules are frozen.
-      </h2>
+      <h2 class="title is-3">Method overview</h2>
+      <img src="assets/diffnst_overview.jpg" alt="High level visualization of our diffusion-based neural style transfer process" width="1932" height="506" loading="lazy">
+      <p class="figure-caption is-long">High level visualization of our diffusion-based neural style transfer process. (left) Trainable MLP in the self-attention blocks of the LDM Unet modules. (right) Attention values and ALADIN style codes are extracted from the style image. The content image is re-colored by the style image, after which the LDM extracts content noises from it. These are interleaved into the reverse diffusion process at multiple time steps to generate a stylized version for the loss objective. Green modules are trainable, and blue modules are frozen.</p>
     </div>
   </div>
-</section>
-<!-- End teaser video -->
+  </section>
 
-<!-- Figure3 Image-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section is-band">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/diggnst_Fig3.png">
-      <h2 class="subtitle has-text-centered">
-        Visualization of style code ablation. The more disentangled ALADIN-NST embedding carries over less semantic information from the style images.
-      </h2>
+      <h2 class="title is-3">Style code ablation</h2>
+      <img src="assets/diggnst_Fig3.png" alt="Visualization of style code ablation" width="1529" height="1210" loading="lazy">
+      <p class="figure-caption">Visualization of style code ablation. The more disentangled ALADIN-NST embedding carries over less semantic information from the style images.</p>
     </div>
   </div>
-</section>
-<!-- Figure3 Image-->
+  </section>
 
-<!-- Figure4 Image-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/diggnst_Fig4.png">
-      <h2 class="subtitle has-text-centered">
-        Controlling the style-based content deformation of the stylized image at inference time by varying the starting timestep to apply pre-extracted content noises from the content image inversion.
-      </h2>
+      <h2 class="title is-3">Controlling deformation</h2>
+      <img src="assets/diggnst_Fig4.png" alt="Controlling the style-based content deformation of the stylized image at inference time by varying the starting timestep to apply pre-extracted content…" width="1894" height="744" loading="lazy">
+      <p class="figure-caption">Controlling the style-based content deformation of the stylized image at inference time by varying the starting timestep to apply pre-extracted content noises from the content image inversion.</p>
     </div>
   </div>
-</section>
-<!-- Figure4 Image -->
+  </section>
 
-<!-- Figure6 Image-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section is-band">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/diggnst_Fig6.png">
-      <h2 class="subtitle has-text-centered">
-        Deformable style transfer, comparing to NNST, CAST, NeAT, and PARASOL. All our figures are generated using images from the ALADIN-NST test set, which were not seen during training. More in the supplementary materials.
-      </h2>
+      <h2 class="title is-3">Comparison with other methods</h2>
+      <img src="assets/diggnst_Fig6.png" alt="Deformable style transfer, comparing to NNST, CAST, NeAT, and PARASOL. All our figures are generated using images from the ALADIN-NST test set, which were…" width="884" height="1280" loading="lazy">
+      <p class="figure-caption">Deformable style transfer, comparing to NNST, CAST, NeAT, and PARASOL. All our figures are generated using images from the ALADIN-NST test set, which were not seen during training. More in the supplementary materials.</p>
     </div>
   </div>
-</section>
-<!-- Figure6 Image -->
+  </section>
 
-
-<!-- Paper poster -->
-<!--
-  <section class="hero is-small is-light">
-  <div class="hero-body">
+  <section class="section" id="BibTeX">
     <div class="container">
-      <h2 class="title">Poster</h2>
-
-      <iframe  src="static/pdfs/sample.pdf" width="100%" height="550">
-          </iframe>
-        
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Ruta:diffnst:ECCVWS:2024,
+  author    = {Ruta, Dan and Tarrés, Gemma C and Gilbert, Andrew and Shechtman, Eli and Kolkin, Nick and Collomosse, John},
+  title     = {Diff-nst: Diffusion interleaving for deformable neural style transfer},
+  booktitle = {European Conference of Computer Vision 2024, Vision for Art (VISART VII) Workshop, 2024},
+  year      = {2024}
+}</code></pre>
       </div>
     </div>
   </section>
--->
-<!--End paper poster -->
-
-
-<!--BibTex citation -->
-  <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <h2 class="title">BibTeX</h2>
-      <pre><code>@inproceedings{Ruta:diffnst:ECCVWS:2024,
-        AUTHOR = Ruta, Dan and  Tarrés, Gemma C and Gilbert, Andrew and Shechtman, Eli and Kolkin, Nick and Collomosse, John",
-        TITLE = "Diff-nst: Diffusion interleaving for deformable neural style transfer",
-        BOOKTITLE = "European Conference of Computer Vision 2024, Vision for Art (VISART VII) Workshop, 2024",
-        YEAR = "2024",
-        ​}</code></pre>
-    </div>
-</section>
-<!--End BibTex citation -->
-
-
-
+  </main>
 
   <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fdiffnst%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fdiffnst%2F&amp;text=Diff-nst%3A%20Diffusion%20interleaving%20for%20deformable%20neural%20style%20transfer" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
 
-          <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-
-        </div>
-      </div>
-    </div>
-  </div>
-</footer>
-
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
-
-    <!-- End of Statcounter Code -->
-
-  </body>
-  </html>
+</body>
+</html>
